@@ -5,7 +5,7 @@ Maintainer: Debian EFI team <debian-efi@lists.debian.org>
 Standards-Version: 4.3.0
 Build-Depends: debhelper (>= 10.1~),
  sbsigntool [amd64 arm64 i386],
- shim-unsigned (= 15.8-1deepin3),
+ shim-unsigned (>= 15.8-1deepin3),
 
 Package: shim-helpers-amd64-signed
 Architecture: amd64

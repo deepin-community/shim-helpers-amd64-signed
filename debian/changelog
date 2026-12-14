@@ -1,3 +1,12 @@
+shim-helpers-amd64-signed (1+15.8+1deepin4) unstable; urgency=medium
+
+  * Relax the Build-Depends on shim-unsigned to (>= 15.8-1deepin3)
+    - Do not pin the exact shim-unsigned version, so this source package
+      can be built against newer shim-unsigned revisions without an extra
+      upload
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 14 Dec 2026 13:47:41 +0800
+
 shim-helpers-amd64-signed (1+15.8+1deepin3) unstable; urgency=medium
 
   * Update to shim 15.8-1deepin3 and signed
