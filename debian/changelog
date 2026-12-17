@@ -1,3 +1,9 @@
+shim-helpers-amd64-signed (1+15.8+1deepin4) unstable; urgency=medium
+
+  * Fix R³.
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 17 Dec 2026 14:21:03 +0800
+
 shim-helpers-amd64-signed (1+15.8+1deepin3) unstable; urgency=medium
 
   * Update to shim 15.8-1deepin3 and signed
